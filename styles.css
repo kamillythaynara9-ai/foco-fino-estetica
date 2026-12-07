@@ -312,3 +312,29 @@ section { position: relative; }
   html { scroll-behavior: auto; }
   .revela { opacity: 1; transform: none; filter: none; }
 }
+
+/* ===== Modo escuro automático (segue o aparelho) ===== */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --texto: #E8ECF2; --texto-suave: #A3AEBD; }
+  body { background: #0A1420; }
+  .hero { background: radial-gradient(50% 40% at 85% 30%, rgba(43,89,255,.18), transparent 70%), #0A1420; }
+  .topo.vidro { background: rgba(10, 20, 32, .8); box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+  .marca-nome em { color: var(--safira-claro); }
+  .menu-botao { background: #E8ECF2; }
+  .menu-botao span:not(.sr) { background: #0A1420; }
+  .selo-nota, .servicos, .diagnostico, .etapa, .cookies { background: #111F30; }
+  .dia { background: #0A1420; }
+  .avaliacoes, .contato { background: #0E1A28; }
+  .etapa { box-shadow: 0 20px 50px rgba(0, 0, 0, .4); }
+  .cookies { color: #E8ECF2; }
+  .botao-suave { background: rgba(255, 255, 255, .08); color: #E8ECF2; }
+  .botao-suave::before { background: rgba(255, 255, 255, .14); }
+  .contato .botao-suave, .depoimento-vazio { background: rgba(255, 255, 255, .06); }
+  .topo-cta, .botao-cheio-cor { background: #E8ECF2; color: #0A1420; }
+  .topo-cta:hover, .botao-cheio-cor:hover { color: #fff; }
+  .anel text { fill: #E8ECF2; }
+  .horario span { color: #E8ECF2; }
+  h1 em, h2 em { color: var(--safira-claro); }
+  .rodape { background: #060D16; }
+}
